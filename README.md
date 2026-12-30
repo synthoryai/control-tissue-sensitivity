@@ -1,6 +1,6 @@
 # How the choice of control tissue changes an RNA comparison
 
-Reference groups alone can change the reported disease contrast.
+Changing the reference tissue changed the estimated disease contrast. When we subtract the two additive contrasts, the shared case mean cancels. The remaining difference compares the reference groups.
 
 [Interactive article](https://synthoryai.github.io/control-tissue-sensitivity/) · [Methods and decisions](METHODS.md) · [Full verification runs](https://github.com/synthoryai/control-tissue-sensitivity/actions/workflows/verify.yml) · [CSV](docs/estimates.csv) · [JSON](docs/evidence.json)
 
@@ -10,7 +10,7 @@ Canada compared the same 19 nonalcoholic steatohepatitis (NASH) cases with 20 si
 
 With the 19 liver cases held fixed, 13 of 36 genes met the original change rule when the reference shifted between 24 disease-free donors and 20 with simple steatosis. In the Danish arm-skin analysis of 18 paired donors and 21 healthy controls, only two of 19 genes cleared the increase margin and one supported similarity. Thirteen were unresolved and three unmeasurable.
 
-For additive contrasts the case mean cancels. The difference estimates a contrast between reference groups. Age, BMI, recruitment and batch may differ. Liver used a point estimate reaching or beyond ±0.35 with a 90% interval excluding zero. Skin required the oriented 90% interval beyond ±0.50. Comparing success rates would be misleading.
+Age, BMI, recruitment and batch may differ between reference groups. Liver used a point estimate reaching or beyond ±0.35 with a 90% interval excluding zero. Skin required the oriented 90% interval beyond ±0.50. Comparing success rates would be misleading.
 
 ## Reproduce
 
