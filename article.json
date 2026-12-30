@@ -1,0 +1,111 @@
+{
+  "repo": "control-tissue-sensitivity",
+  "title": "How the choice of control tissue changes an RNA comparison",
+  "units": "36 liver genes · 19 skin genes",
+  "level": "Processed-data reproduction",
+  "source": "GSE89632 and GSE193309 expression data with frozen gene panels and forecasts",
+  "scope": "The run rebuilds tissue contrasts from deposited measurements. Stored forecasts allow rescoring only. The Canadian liver measurements are on a log-like deposited scale whose exact transformation is uncertain. The two tissues have different decision rules.",
+  "next": "Use matched reference populations and specify a margin and precision goal for each tissue before comparing results.",
+  "field": "Hepatology · Dermatology · Study design",
+  "lead": "Reference groups alone can change the reported disease contrast.",
+  "question": "How much does a disease contrast change when the same cases are compared with different reference tissues?",
+  "method": "Canada compared the same 19 nonalcoholic steatohepatitis (NASH) cases with 20 simple-steatosis and 24 disease-free donors. In Denmark, 18 donors provided lesional and nonlesional arm biopsies and 21 donors provided healthy arm skin. We averaged repeat biopsies per donor and tissue.",
+  "results": "With the 19 liver cases held fixed, 13 of 36 genes met the original change rule when the reference shifted between 24 disease-free donors and 20 with simple steatosis. In the Danish arm-skin analysis of 18 paired donors and 21 healthy controls, only two of 19 genes cleared the increase margin and one supported similarity. Thirteen were unresolved and three unmeasurable.",
+  "limit": "For additive contrasts the case mean cancels. The difference estimates a contrast between reference groups. Age, BMI, recruitment and batch may differ. Liver used a point estimate reaching or beyond ±0.35 with a 90% interval excluding zero. Skin required the oriented 90% interval beyond ±0.50. Comparing success rates would be misleading.",
+  "checks": "Only seven liver intervals were wholly beyond ±0.35. ACACA cleared the point threshold by 0.00000845 units. In skin, BTC became unresolved when regions were pooled. Neither forecasting exercise established a Synthory advantage. Among 25 resolved liver outcomes, a simple checklist got four right and Synthory two, with 16 and 22 abstentions respectively. Both got two of three resolved arm-skin labels right and abstained on the third.",
+  "refs": [
+    [
+      "Canadian liver study · histology and donor recruitment",
+      "https://doi.org/10.1002/hep.27695"
+    ],
+    [
+      "GSE89632 · Canada · liver expression and histology groups",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE89632"
+    ],
+    [
+      "Danish atopic dermatitis cohort · regional skin biopsies",
+      "https://doi.org/10.1016/j.jid.2022.10.004"
+    ],
+    [
+      "GSE193309 · Denmark · anatomical site and biopsy metadata",
+      "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE193309"
+    ],
+    [
+      "Ewald et al. · atopic dermatitis signature, Table 2",
+      "https://doi.org/10.1186/s12920-015-0133-x"
+    ]
+  ],
+  "figures": [
+    {
+      "tab": "Liver",
+      "title": "How much evidence clears the margin?",
+      "caption": "Of 36 genes, the first rule requires a point estimate at least 0.35 units from zero with a 90% interval excluding zero. The stricter rule requires the entire interval beyond the margin. These counts overlap.",
+      "axis": "Genes",
+      "digits": 0,
+      "rows": [
+        [
+          "Original rule",
+          "liver/directional_genes"
+        ],
+        [
+          "Stricter rule",
+          "liver/whole_interval_beyond_margin"
+        ]
+      ]
+    },
+    {
+      "tab": "Liver examples",
+      "title": "Direct reference differences",
+      "caption": "Disease-free liver minus simple steatosis for three illustrative genes. Pointwise 90% bootstrap intervals, in deposited array units. The 19 common cases cancel.",
+      "axis": "Array units",
+      "digits": 3,
+      "rows": [
+        [
+          "CYP7A1",
+          "liver/genes/CYP7A1/change",
+          "liver/genes/CYP7A1/CI90/0",
+          "liver/genes/CYP7A1/CI90/1"
+        ],
+        [
+          "DGAT2",
+          "liver/genes/DGAT2/change",
+          "liver/genes/DGAT2/CI90/0",
+          "liver/genes/DGAT2/CI90/1"
+        ],
+        [
+          "ACACA",
+          "liver/genes/ACACA/change",
+          "liver/genes/ACACA/CI90/0",
+          "liver/genes/ACACA/CI90/1"
+        ]
+      ]
+    },
+    {
+      "tab": "Arm skin",
+      "title": "Change in estimated lesion effect",
+      "caption": "All 19 genes, oriented by published direction. A directional call requires the full 90% interval to clear ±0.50 log₂. This rule differs from the liver test.",
+      "axis": "Genes",
+      "digits": 0,
+      "rows": [
+        [
+          "Larger with healthy skin",
+          "skin/arm/labels/healthy_larger"
+        ],
+        [
+          "Similar",
+          "skin/arm/labels/similar"
+        ],
+        [
+          "Unresolved",
+          "skin/arm/labels/unresolved"
+        ],
+        [
+          "Unmeasurable",
+          "skin/arm/labels/unmeasurable"
+        ]
+      ]
+    }
+  ],
+  "absolute": 1e-10,
+  "relative": 0
+}

@@ -1,0 +1,306 @@
+{
+  "liver": {
+    "ACACA": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "C3": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "CCL2": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "CD68": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "COL1A1": {
+      "checklist": "lower",
+      "synthory": "abstain"
+    },
+    "COL1A2": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "COL3A1": {
+      "checklist": "lower",
+      "synthory": "abstain"
+    },
+    "CXCL10": {
+      "checklist": "lower",
+      "synthory": "abstain"
+    },
+    "CYP1A2": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "CYP2C19": {
+      "checklist": "higher",
+      "synthory": "abstain"
+    },
+    "CYP2E1": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "CYP7A1": {
+      "checklist": "lower",
+      "synthory": "lower"
+    },
+    "DCN": {
+      "checklist": "stable",
+      "synthory": "abstain"
+    },
+    "DGAT2": {
+      "checklist": "lower",
+      "synthory": "lower"
+    },
+    "FASN": {
+      "checklist": "abstain",
+      "synthory": "lower"
+    },
+    "GPNMB": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "HSD17B13": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "IL1B": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "IL6": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "KRT19": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "KRT7": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "LGALS3": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "LST1": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "LUM": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "MMP2": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "PLIN2": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "PPARG": {
+      "checklist": "stable",
+      "synthory": "abstain"
+    },
+    "SCD": {
+      "checklist": "lower",
+      "synthory": "abstain"
+    },
+    "SERPINE1": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "SLCO1B1": {
+      "checklist": "stable",
+      "synthory": "abstain"
+    },
+    "SPP1": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "TGFB1": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "TIMP1": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "TNF": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "TREM2": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    },
+    "VIM": {
+      "checklist": "abstain",
+      "synthory": "abstain"
+    }
+  },
+  "skin": {
+    "checklist": {
+      "AKR1B10": {
+        "class": "abstain",
+        "change": 0.5249408896379512
+      },
+      "BTC": {
+        "class": "healthy_larger",
+        "change": 1.5993158484016492
+      },
+      "C15ORF48": {
+        "class": "similar",
+        "change": 0.13840101801937266
+      },
+      "CIDEC": {
+        "class": "abstain",
+        "change": null
+      },
+      "HSD11B1": {
+        "class": "healthy_larger",
+        "change": 1.3334283567251028
+      },
+      "HSPB7": {
+        "class": "abstain",
+        "change": 0.5164658429477099
+      },
+      "IGFL1": {
+        "class": "abstain",
+        "change": 0.6388967176525998
+      },
+      "MMP3": {
+        "class": "abstain",
+        "change": null
+      },
+      "MS4A14": {
+        "class": "abstain",
+        "change": null
+      },
+      "MUC7": {
+        "class": "abstain",
+        "change": null
+      },
+      "NUF2": {
+        "class": "abstain",
+        "change": 0.48450359050877667
+      },
+      "OASL": {
+        "class": "abstain",
+        "change": 0.8236494540507133
+      },
+      "PLIN1": {
+        "class": "abstain",
+        "change": -0.02452375529380313
+      },
+      "S100A9": {
+        "class": "healthy_larger",
+        "change": 2.0267666983019197
+      },
+      "SCGB1D2": {
+        "class": "abstain",
+        "change": 0.28875985859036113
+      },
+      "SCGB2A1": {
+        "class": "abstain",
+        "change": null
+      },
+      "SELE": {
+        "class": "abstain",
+        "change": 0.6504879795441592
+      },
+      "SERPINB3": {
+        "class": "abstain",
+        "change": 0.7744106597345644
+      },
+      "WIF1": {
+        "class": "healthy_larger",
+        "change": 1.6937504830342973
+      }
+    },
+    "synthory": {
+      "AKR1B10": {
+        "class": "abstain",
+        "change": 0.5249
+      },
+      "BTC": {
+        "class": "healthy_larger",
+        "change": 1.5993
+      },
+      "C15ORF48": {
+        "class": "abstain",
+        "change": 0.1384
+      },
+      "CIDEC": {
+        "class": "abstain",
+        "change": null
+      },
+      "HSD11B1": {
+        "class": "healthy_larger",
+        "change": 1.3334
+      },
+      "HSPB7": {
+        "class": "abstain",
+        "change": 0.5165
+      },
+      "IGFL1": {
+        "class": "abstain",
+        "change": 0.6389
+      },
+      "MMP3": {
+        "class": "abstain",
+        "change": null
+      },
+      "MS4A14": {
+        "class": "abstain",
+        "change": null
+      },
+      "MUC7": {
+        "class": "abstain",
+        "change": null
+      },
+      "NUF2": {
+        "class": "abstain",
+        "change": 0.4845
+      },
+      "OASL": {
+        "class": "abstain",
+        "change": 0.8236
+      },
+      "PLIN1": {
+        "class": "abstain",
+        "change": -0.0245
+      },
+      "S100A9": {
+        "class": "healthy_larger",
+        "change": 2.0268
+      },
+      "SCGB1D2": {
+        "class": "abstain",
+        "change": 0.2888
+      },
+      "SCGB2A1": {
+        "class": "abstain",
+        "change": null
+      },
+      "SELE": {
+        "class": "abstain",
+        "change": 0.6505
+      },
+      "SERPINB3": {
+        "class": "abstain",
+        "change": 0.7744
+      },
+      "WIF1": {
+        "class": "healthy_larger",
+        "change": 1.6938
+      }
+    }
+  }
+}

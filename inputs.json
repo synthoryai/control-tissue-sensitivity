@@ -1,0 +1,26 @@
+{
+  "forecasts.json": {
+    "bytes": 6166,
+    "sha256": "fdcea4c39e7bec725dea4920c88a6f0d78c46600a8a1c792907cd78ab2db10b3"
+  },
+  "GSE193309_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193309/matrix/GSE193309_series_matrix.txt.gz",
+    "bytes": 14234,
+    "sha256": "d0624a62b933337b876b276e6b7113c011b790a37ee00a56e2bd78705b8aab56"
+  },
+  "GSE193309_count_matrix.csv.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE193nnn/GSE193309/suppl/GSE193309_count_matrix.csv.gz",
+    "bytes": 9563761,
+    "sha256": "f69dd792fd83869f13df04e6e2d1d4a55230e42ec79ad4610d6f81159c3a1311"
+  },
+  "GSE89632_series_matrix.txt.gz": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE89nnn/GSE89632/matrix/GSE89632_series_matrix.txt.gz",
+    "bytes": 7588773,
+    "sha256": "b8184cd4331823183d1c63232dbd0372bdffa6f847bb0f2830de84f5315d88da"
+  },
+  "GPL14951.soft": {
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GPL14951&targ=self&form=text&view=full",
+    "bytes": 62052242,
+    "sha256": "372432a38c376c0d3dd8965c640f8758fcc9e715bd4999bf1636cc25464af5a5"
+  }
+}
